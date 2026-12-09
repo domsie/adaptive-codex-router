@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adaptive Codex Router"
+  short_description: "Quality-first Codex model and reasoning routing"
+  default_prompt: "Use $adaptive-codex-router in AUTO mode. Preserve the task's quality floor, use native OpenAI subagents only when beneficial, and keep limit awareness off unless explicitly enabled."
